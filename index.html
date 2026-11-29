@@ -1,11 +1,38 @@
+<!-- index.html -->
 <!DOCTYPE html>
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yol Haritası</title>
+  <title>Keşfet ve Yol Haritanı Bul</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Merhaba, site çalışıyor!</h1>
+  <div class="container">
+    <!-- 1. Karşılama Bölümü -->
+    <section id="hero" class="section">
+      <h1>Keşfet ve Yol Haritanı Bul</h1>
+      <p>Yazılım dünyasında hangi alana ilgi duyduğunu uygulamalı görevlerle keşfet. Her alanı dene, puanla ve sana özel kariyer roadmap'ini çıkar.</p>
+      <button id="btn-start" class="btn">Başla</button>
+    </section>
+
+    <!-- 2. Alan Kartları Bölümü -->
+    <section id="areas" class="section hidden">
+      <h2>Yazılım Alanları</h2>
+      <div id="cards-container" class="grid"></div>
+    </section>
+
+    <!-- 3. Görev Bölümü -->
+    <section id="task" class="section hidden">
+      <div id="task-container"></div>
+    </section>
+
+    <!-- 4. Sonuç Bölümü -->
+    <section id="result" class="section hidden">
+      <div id="result-container"></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
 </body>
 </html>
